@@ -1,0 +1,16 @@
+# Secrets & Firebase credentials
+serviceAccountKey.json
+.env
+.streamlit/secrets.toml
+
+# Virtual environment & Python cache
+brenv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime outputs & raw MRI volumes
+plots/
+*.nii
+*.nii.gz

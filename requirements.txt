@@ -1,0 +1,14 @@
+torch
+numpy
+nibabel
+matplotlib
+plotly
+scikit-image
+firebase-admin
+streamlit
+pandas
+seaborn
+streamlit-echarts
+streamlit-option-menu
+google-generativeai
+PIL
